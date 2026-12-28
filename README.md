@@ -207,8 +207,6 @@ The integration tests use `TEST_DATABASE_URL` if set, otherwise `DATABASE_URL`. 
 5. Deploy. `vercel.json` schedules `/api/cron/no-shows` daily at 00:00 IST (18:30 UTC). That fits the Hobby plan's one-run-per-day limit.
 6. Open the site on a phone and use "Add to Home Screen" to test push (iOS requires the installed PWA).
 
-Paste the live URL at the top of this README.
-
 ## Limitations and what breaks at scale
 
 - **One canteen per deployment.** The schema has `canteenId` everywhere, but sign-up attaches students to the first canteen. A multi-canteen campus needs a canteen picker and per-canteen staff invites.
